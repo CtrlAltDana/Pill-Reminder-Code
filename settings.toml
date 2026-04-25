@@ -1,0 +1,27 @@
+
+# Color can be set to red, yellow, orange, green, teal,
+# cyan, blue, purple, magenta, white, gold,
+# pink, aqua, jade, amber, old lace, or rainbow.
+color = "rainbow"
+
+# Animation can set to solid, chase, comet, sparkle, or
+# rainbow (will ignore color choice).
+animation = "comet"
+
+# The refresh rate of the animation in seconds.
+speed = "0.12"
+
+# Time in fractional hours to sleep before turning on
+# the LEDs again.
+sleep_duration = "22.5"
+
+# Whether or not to play audio when the button is pressed.
+play_sound = "True"
+
+# Name of the wave audio file to play.
+audio_file = "Wow sound effect.wav"
+
+# Time in seconds to wait after pressing the button to fade out the LEDs.
+# Useful if you want the lights to stay on while the audio plays.
+# The fade out takes about 2 seconds.
+delay = "2.0" 
